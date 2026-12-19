@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+swapcircle.db
+*.db-shm
+*.db-wal
+.env
+static/uploads/*
+!static/uploads/.gitkeep
